@@ -1,0 +1,394 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "_id": "prod_001",
+      "name": "ABC Healthy Biscuits",
+      "barcode": "8901234567890",
+      "brand": "ABC Foods",
+      "ingredients": [
+        "Wheat Flour",
+        "Sugar",
+        "Palm Oil",
+        "Milk Powder",
+        "Salt",
+        "Baking Soda",
+        "Emulsifier INS 322",
+        "Vanilla Flavor"
+      ],
+      "nutrition": {
+        "calories": 450,
+        "protein": 5,
+        "carbohydrates": 65,
+        "fat": 18,
+        "sugar": 12,
+        "sodium": 320,
+        "fiber": 2
+      },
+      "allergens": ["Milk", "Wheat"],
+      "claims": ["Healthy", "Rich in Taste", "Good Source of Energy"],
+      "serving_size": "30g",
+      "scan_date": "2026-01-15T10:30:00",
+      "integrity_score": {
+        "overall_score": 50,
+        "status": "FAIR"
+      }
+    },
+    {
+      "id": "prod_002",
+      "_id": "prod_002",
+      "name": "Nature's Best Granola",
+      "barcode": "9876543210123",
+      "brand": "Nature's Best",
+      "ingredients": [
+        "Rolled Oats",
+        "Honey",
+        "Almonds",
+        "Sunflower Seeds",
+        "Pumpkin Seeds",
+        "Dried Cranberries",
+        "Coconut Oil",
+        "Cinnamon"
+      ],
+      "nutrition": {
+        "calories": 380,
+        "protein": 10,
+        "carbohydrates": 55,
+        "fat": 14,
+        "sugar": 8,
+        "sodium": 120,
+        "fiber": 7
+      },
+      "allergens": ["Tree Nuts"],
+      "claims": ["Natural", "High Protein", "Rich in Fiber", "Heart Healthy"],
+      "serving_size": "45g",
+      "scan_date": "2026-07-01T11:00:00",
+      "integrity_score": {
+        "overall_score": 85,
+        "status": "EXCELLENT"
+      }
+    },
+    {
+      "id": "prod_003",
+      "_id": "prod_003",
+      "name": "Protein Max Shake",
+      "barcode": "5556667778889",
+      "brand": "MaxFit",
+      "ingredients": [
+        "Whey Protein Isolate",
+        "Skim Milk",
+        "Cocoa Powder",
+        "Stevia",
+        "Xanthan Gum",
+        "Natural Flavors",
+        "Sunflower Lecithin"
+      ],
+      "nutrition": {
+        "calories": 150,
+        "protein": 25,
+        "carbohydrates": 6,
+        "fat": 2,
+        "sugar": 1,
+        "sodium": 80,
+        "fiber": 2
+      },
+      "allergens": ["Milk"],
+      "claims": ["High Protein", "Low Sugar", "Low Fat"],
+      "serving_size": "30g",
+      "scan_date": "2026-09-05T16:20:00",
+      "integrity_score": {
+        "overall_score": 92,
+        "status": "EXCELLENT"
+      }
+    },
+    {
+      "id": "prod_004",
+      "_id": "prod_004",
+      "name": "Lay's Classic Potato Chips",
+      "barcode": "02840019901",
+      "brand": "Lay's",
+      "ingredients": [
+        "Potatoes",
+        "Vegetable Oil (Sunflower, Corn, Canola)",
+        "Salt"
+      ],
+      "nutrition": {
+        "calories": 160,
+        "total_fat": 10,
+        "sodium": 170,
+        "total_carbohydrate": 15,
+        "protein": 2,
+        "serving_size": "28g (About 16 chips)"
+      },
+      "allergens": [],
+      "claims": ["NO ARTIFICIAL FLAVORS", "NO PRESERVATIVES", "NO MSG", "GLUTEN FREE", "GUARANTEED FRESH"],
+      "scan_date": "2026-08-15T10:30:00",
+      "integrity_score": {
+        "overall_score": 63,
+        "status": "GOOD"
+      }
+    },
+    {
+      "id": "prod_005",
+      "_id": "prod_005",
+      "name": "Fresh Mango Juice",
+      "barcode": "1112223334445",
+      "brand": "FreshCo",
+      "ingredients": [
+        "Mango Pulp",
+        "Water",
+        "Sugar",
+        "Citric Acid",
+        "Preservative INS 211"
+      ],
+      "nutrition": {
+        "calories": 120,
+        "protein": 1,
+        "carbohydrates": 28,
+        "fat": 0,
+        "sugar": 24,
+        "sodium": 10,
+        "fiber": 1
+      },
+      "allergens": [],
+      "claims": ["Natural", "No Artificial Colors", "Rich in Vitamin C"],
+      "serving_size": "200ml",
+      "scan_date": "2026-08-10T14:20:00",
+      "integrity_score": {
+        "overall_score": 70,
+        "status": "GOOD"
+      }
+    },
+    {
+      "id": "prod_006",
+      "_id": "prod_006",
+      "name": "Organic Almond Milk",
+      "barcode": "9998887776665",
+      "brand": "PureOrganics",
+      "ingredients": [
+        "Almonds",
+        "Water",
+        "Sea Salt",
+        "Natural Flavors"
+      ],
+      "nutrition": {
+        "calories": 60,
+        "protein": 2,
+        "carbohydrates": 3,
+        "fat": 4,
+        "sugar": 1,
+        "sodium": 80,
+        "fiber": 1
+      },
+      "allergens": ["Tree Nuts"],
+      "claims": ["Organic", "Dairy Free", "Low Sugar", "Vegan"],
+      "serving_size": "240ml",
+      "scan_date": "2026-08-05T09:15:00",
+      "integrity_score": {
+        "overall_score": 88,
+        "status": "EXCELLENT"
+      }
+    },
+    {
+      "id": "prod_007",
+      "_id": "prod_007",
+      "name": "Amul Fresh Milk",
+      "barcode": "4445556667778",
+      "brand": "Amul",
+      "ingredients": ["Milk"],
+      "nutrition": {
+        "calories": 170,
+        "protein": 8.3,
+        "carbohydrates": 12.5,
+        "fat": 11.1,
+        "sugar": 0.7,
+        "sodium": 300,
+        "fiber": 0
+      },
+      "allergens": ["Milk"],
+      "claims": ["Fresh", "Pure", "Natural"],
+      "serving_size": "250ml",
+      "scan_date": "2026-08-15T12:00:00",
+      "integrity_score": {
+        "overall_score": 85,
+        "status": "EXCELLENT"
+      }
+    },
+    {
+      "id": "prod_008",
+      "_id": "prod_008",
+      "name": "Margherita Pizza",
+      "barcode": "7778889990001",
+      "brand": "PizzaDelight",
+      "ingredients": [
+        "Wheat Flour",
+        "Cheese",
+        "Tomato Sauce",
+        "Olive Oil",
+        "Yeast",
+        "Salt",
+        "Oregano",
+        "Basil"
+      ],
+      "nutrition": {
+        "calories": 420,
+        "protein": 20,
+        "carbohydrates": 45,
+        "fat": 24,
+        "sugar": 8,
+        "sodium": 350,
+        "fiber": 2
+      },
+      "allergens": ["Milk", "Wheat"],
+      "claims": ["All Natural", "No Artificial Colors", "Made with Real Cheese"],
+      "serving_size": "1 slice (100g)",
+      "scan_date": "2026-08-20T10:00:00",
+      "integrity_score": {
+        "overall_score": 35,
+        "status": "POOR"
+      }
+    },
+    {
+      "id": "prod_009",
+      "_id": "prod_009",
+      "name": "Classic Pasta",
+      "barcode": "2223334445556",
+      "brand": "PastaItaliano",
+      "ingredients": [
+        "Durum Wheat Semolina",
+        "Water",
+        "Salt"
+      ],
+      "nutrition": {
+        "calories": 350,
+        "protein": 12,
+        "carbohydrates": 70,
+        "fat": 2,
+        "sugar": 3,
+        "sodium": 150,
+        "fiber": 4
+      },
+      "allergens": ["Wheat"],
+      "claims": ["Made with 100% Durum Wheat", "Rich in Carbohydrates", "Low Fat"],
+      "serving_size": "100g",
+      "scan_date": "2026-08-22T09:00:00",
+      "integrity_score": {
+        "overall_score": 75,
+        "status": "GOOD"
+      }
+    },
+    {
+      "id": "prod_010",
+      "_id": "prod_010",
+      "name": "Fresh Orange Juice",
+      "barcode": "3334445556667",
+      "brand": "FreshSqueeze",
+      "ingredients": ["Orange Juice"],
+      "nutrition": {
+        "calories": 120,
+        "protein": 1,
+        "carbohydrates": 28,
+        "fat": 0,
+        "sugar": 22,
+        "sodium": 5,
+        "fiber": 1
+      },
+      "allergens": [],
+      "claims": ["100% Pure Juice", "No Added Sugar", "Rich in Vitamin C"],
+      "serving_size": "250ml",
+      "scan_date": "2026-08-18T14:30:00",
+      "integrity_score": {
+        "overall_score": 72,
+        "status": "GOOD"
+      }
+    },
+    {
+      "id": "prod_011",
+      "_id": "prod_011",
+      "name": "Greek Yogurt",
+      "barcode": "5556667778880",
+      "brand": "YogurtDelight",
+      "ingredients": [
+        "Milk",
+        "Live Active Cultures",
+        "Vitamin D"
+      ],
+      "nutrition": {
+        "calories": 150,
+        "protein": 15,
+        "carbohydrates": 8,
+        "fat": 9,
+        "sugar": 6,
+        "sodium": 60,
+        "fiber": 0
+      },
+      "allergens": ["Milk"],
+      "claims": ["High Protein", "Probiotic", "Natural"],
+      "serving_size": "200g",
+      "scan_date": "2026-08-25T08:00:00",
+      "integrity_score": {
+        "overall_score": 82,
+        "status": "EXCELLENT"
+      }
+    },
+    {
+      "id": "prod_012",
+      "_id": "prod_012",
+      "name": "Chocolate Chip Cookies",
+      "barcode": "6667778889990",
+      "brand": "CookieJoy",
+      "ingredients": [
+        "Wheat Flour",
+        "Chocolate Chips",
+        "Sugar",
+        "Butter",
+        "Eggs",
+        "Salt",
+        "Baking Soda",
+        "Vanilla Extract"
+      ],
+      "nutrition": {
+        "calories": 500,
+        "protein": 6,
+        "carbohydrates": 65,
+        "fat": 25,
+        "sugar": 30,
+        "sodium": 180,
+        "fiber": 2
+      },
+      "allergens": ["Wheat", "Milk", "Eggs"],
+      "claims": ["Homemade Taste", "All Natural", "No Preservatives"],
+      "serving_size": "2 cookies (50g)",
+      "scan_date": "2026-08-28T16:00:00",
+      "integrity_score": {
+        "overall_score": 30,
+        "status": "POOR"
+      }
+    },
+    {
+      "id": "prod_013",
+      "_id": "prod_013",
+      "name": "Apple Juice",
+      "barcode": "7778889990002",
+      "brand": "AppleFresh",
+      "ingredients": ["Apple Juice", "Vitamin C"],
+      "nutrition": {
+        "calories": 100,
+        "protein": 0.5,
+        "carbohydrates": 26,
+        "fat": 0,
+        "sugar": 22,
+        "sodium": 5,
+        "fiber": 0.5
+      },
+      "allergens": [],
+      "claims": ["100% Pure Apple Juice", "No Added Sugar", "Rich in Vitamin C"],
+      "serving_size": "200ml",
+      "scan_date": "2026-08-30T10:00:00",
+      "integrity_score": {
+        "overall_score": 70,
+        "status": "GOOD"
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f8f9fc;
+  color: #1a1a2e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Elegant Card */
+.card-elegant {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04), 0 1px 4px rgba(0, 0, 0, 0.02);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.card-elegant:hover {
+  box-shadow: 0 8px 48px rgba(0, 0, 0, 0.06), 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* Gradient Text */
+.gradient-text-elegant {
+  background: linear-gradient(135deg, #6C3CE1 0%, #4F46E5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Buttons */
+.btn-elegant {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: white;
+  background: linear-gradient(135deg, #6C3CE1 0%, #4F46E5 100%);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.2px;
+}
+
+.btn-elegant:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(108, 60, 225, 0.3);
+}
+
+.btn-elegant:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-elegant-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #6C3CE1;
+  background: transparent;
+  border: 2px solid #e8e4f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  letter-spacing: 0.2px;
+}
+
+.btn-elegant-outline:hover {
+  border-color: #6C3CE1;
+  background: #f8f6ff;
+  transform: translateY(-2px);
+}
+
+/* Upload Zone */
+.upload-elegant {
+  position: relative;
+  border: 2px dashed #e8e4f0;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  background: #fafbff;
+}
+
+.upload-elegant:hover {
+  border-color: #6C3CE1;
+  background: #f8f6ff;
+  transform: scale(1.01);
+}
+
+.upload-elegant.dragover {
+  border-color: #6C3CE1;
+  background: #f0ecff;
+  transform: scale(1.02);
+}
+
+.upload-elegant.has-image {
+  border-color: #10b981;
+  background: #f0fdf6;
+}
+
+/* Stats */
+.stat-elegant {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.25rem;
+  border: 1px solid #f0edf5;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-elegant:hover {
+  border-color: #6C3CE1;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(108, 60, 225, 0.06);
+}
+
+/* Badges */
+.badge-elegant {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 1rem;
+  border-radius: 100px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.badge-elegant-purple {
+  background: #f0ecff;
+  color: #6C3CE1;
+}
+
+.badge-elegant-green {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.badge-elegant-amber {
+  background: #fffbeb;
+  color: #d97706;
+}
+
+/* Navbar */
+.nav-elegant {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+/* Animations */
+@keyframes float-elegant {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes slide-up-elegant {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in-elegant {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-float-elegant {
+  animation: float-elegant 4s ease-in-out infinite;
+}
+
+.animate-slide-up-elegant {
+  animation: slide-up-elegant 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-fade-in-elegant {
+  animation: fade-in-elegant 0.5s ease-out forwards;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1edf5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #6C3CE1, #4F46E5);
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5B2FD9;
+}

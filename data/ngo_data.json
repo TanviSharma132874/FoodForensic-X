@@ -1,0 +1,37 @@
+{
+  "ngos": [
+    {
+      "id": "ngo_001",
+      "name": "Happy Children Home",
+      "type": "orphanage",
+      "lat": 28.6139,
+      "lng": 77.2090,
+      "capacity": 50,
+      "current_need": 30,
+      "food_preferences": ["cooked", "packaged", "vegetarian"],
+      "contact": "9876543210"
+    },
+    {
+      "id": "ngo_002",
+      "name": "Elder Care Foundation",
+      "type": "old_age_home",
+      "lat": 28.7041,
+      "lng": 77.1025,
+      "capacity": 40,
+      "current_need": 25,
+      "food_preferences": ["soft_food", "vegetarian", "healthy"],
+      "contact": "9876543211"
+    },
+    {
+      "id": "ngo_003",
+      "name": "Food For All",
+      "type": "shelter",
+      "lat": 28.5355,
+      "lng": 77.3910,
+      "capacity": 100,
+      "current_need": 80,
+      "food_preferences": ["cooked", "packaged", "all_types"],
+      "contact": "9876543212"
+    }
+  ]
+}

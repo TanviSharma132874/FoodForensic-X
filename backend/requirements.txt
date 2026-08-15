@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+python-dotenv
+pymongo
+numpy
+pandas
+scikit-learn
+opencv-python-headless
+pytesseract
