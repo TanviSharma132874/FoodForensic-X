@@ -27,8 +27,12 @@ async def search_products(
             results.append({
                 'id': product.get('_id') or product.get('id') or product_id,
                 'name': product.get('name', 'Unknown Product'),
+                'brand': product.get('brand', 'Unknown Brand'),
                 'barcode': product.get('barcode'),
                 'integrity_score': product.get('integrity_score', {}).get('overall_score', 0),
+                'ingredients': product.get('ingredients', []),
+                'allergens': product.get('allergens', []),
+                'claims': product.get('claims', []),
                 'scan_date': product.get('scan_date')
             })
     else:
@@ -47,8 +51,12 @@ async def search_products(
                 results.append({
                     'id': product.get('_id') or product.get('id') or product_id,
                     'name': product.get('name', 'Unknown Product'),
+                    'brand': product.get('brand', 'Unknown Brand'),
                     'barcode': product.get('barcode'),
                     'integrity_score': product.get('integrity_score', {}).get('overall_score', 0),
+                    'ingredients': product.get('ingredients', []),
+                    'allergens': product.get('allergens', []),
+                    'claims': product.get('claims', []),
                     'scan_date': product.get('scan_date')
                 })
     
